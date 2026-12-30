@@ -1,6 +1,6 @@
 # Rizal Community Center - Ubuntu Laptop Setup
 
-![Ubuntu](https://img.shields.io/badge/Ubuntu-24.04%30LTS-E95420?logo=ubuntu&logoColor=white)
+![Ubuntu](https://img.shields.io/badge/Ubuntu-24.04%20LTS-E95420?logo=ubuntu&logoColor=white)
 ![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)
 ![Status](https://img.shields.io/badge/Status-Active-brightgreen)
 ![Contributions Welcome](https://img.shields.io/badge/Contributions-Welcome-blue)
@@ -37,7 +37,7 @@ After changing the directory please use the following commands.
 chmod +x setup.sh
 sudo ./setup.sh
 ```
-Reboot and enjoy! 
+Reboot and complete the [workstation handoff checklist](HANDOFF.md).
 
 ## Installed Tools
 
@@ -50,10 +50,6 @@ Reboot and enjoy!
 | **Cheese**           | Webcam utility                       | 📸   |
 | **GNOME Tweaks**     | Desktop customization                | ⚙️   |
 | **Build Essentials** | Compilers & developer tools          | 🛠   |
-
-## Additional Tools
-
-For more optional apps, see docs/additional-tools.md
 
 ## Contributing
 We welcome contributions to make these laptops even more useful!
